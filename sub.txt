@@ -1,0 +1,2 @@
+vless://ec0d60d7-aee1-43d7-a252-53d42927e475@ir.norela.ir:8443?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=te_kO1-zsMK9dfPFZC9F4FJRQ7qVKUUUKPEY3kQuGlg&sid=30abaf789370d2cd&spx=%2F#%F0%9F%87%B3%F0%9F%87%B1
+vless://ec0d60d7-aee1-43d7-a252-53d42927e475@ir.norela.ir:8444?encryption=none&security=none&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7
